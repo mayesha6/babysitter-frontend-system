@@ -42,10 +42,10 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
     <form onSubmit={handleLogin}>
       <div className="form-group">
         <label className="form-label" style={{ fontWeight: '600' }}>Email Address</label>
-        <input 
-          type="email" 
-          placeholder="parent@gmail.com" 
-          className="form-control" 
+        <input
+          type="email"
+          placeholder="parent@gmail.com"
+          className="form-control"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
@@ -57,10 +57,10 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
             Forgot password?
           </button>
         </div>
-        <input 
-          type="password" 
-          placeholder="••••••••" 
-          className="form-control" 
+        <input
+          type="password"
+          placeholder="••••••••"
+          className="form-control"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         />
@@ -73,9 +73,9 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
       {/* 1-Click Role Login Section */}
       <div style={{ marginTop: '28px', paddingTop: '20px', borderTop: '1px solid var(--color-gray-border)' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', marginBottom: '14px' }}>
-          <Sparkles size={14} color="var(--color-primary)" />
+          {/* <Sparkles size={14} color="var(--color-primary)" /> */}
           <span style={{ fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.8px', color: 'var(--color-body)' }}>
-            One-Click Role Login / ডেমো লগইন
+            One-Click Role Login / Demo Login
           </span>
         </div>
 
@@ -108,9 +108,9 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
                   <span>Admin</span>
                   <span style={{ fontSize: '11px', background: '#8b5cf6', color: 'white', padding: '2px 6px', borderRadius: '10px', fontWeight: '600' }}>Full Access</span>
                 </div>
-                <div style={{ fontSize: '12px', color: '#6d28d9', marginTop: '2px' }}>
+                {/* <div style={{ fontSize: '12px', color: '#6d28d9', marginTop: '2px' }}>
                   সব ভেরিফিকেশন, ইউজার ও পেমেন্ট ম্যানেজমেন্ট
-                </div>
+                </div> */}
               </div>
             </div>
             {roleLoading === 'SUPER_ADMIN' ? (
@@ -148,9 +148,9 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
                   <span>User / Parent</span>
                   <span style={{ fontSize: '11px', background: 'var(--color-primary)', color: 'white', padding: '2px 6px', borderRadius: '10px', fontWeight: '600' }}>Employer</span>
                 </div>
-                <div style={{ fontSize: '12px', color: 'var(--color-body)', marginTop: '2px' }}>
+                {/* <div style={{ fontSize: '12px', color: 'var(--color-body)', marginTop: '2px' }}>
                   জব পোস্ট, সিটার হায়ার ও বুকিং পরিচালনা
-                </div>
+                </div> */}
               </div>
             </div>
             {roleLoading === 'PARENT' ? (
@@ -188,9 +188,9 @@ export default function LoginForm({ email, setEmail, password, setPassword, load
                   <span>Babysitter</span>
                   <span style={{ fontSize: '11px', background: 'var(--color-tertiary-dark)', color: 'white', padding: '2px 6px', borderRadius: '10px', fontWeight: '600' }}>Caregiver</span>
                 </div>
-                <div style={{ fontSize: '12px', color: 'var(--color-body)', marginTop: '2px' }}>
+                {/* <div style={{ fontSize: '12px', color: 'var(--color-body)', marginTop: '2px' }}>
                   জব খোঁজা, অ্যাপ্লাই ও শিডিউল ম্যানেজমেন্ট
-                </div>
+                </div> */}
               </div>
             </div>
             {roleLoading === 'BABYSITTER' ? (
